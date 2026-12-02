@@ -1,16 +1,21 @@
 .section {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
     align-items: flex-start;
-    gap: 60px;
+    gap: 230px;
     padding: 50px 8%;
+    width: 90%;
+
+
+    justify-content: space-evenly;
+    margin: auto;
 }
 
 .h1 {
     margin: 0;
     text-align: center;
-    margin-top: 80px;
+    margin-top: 70px;
+    font-size: 60px;
 }
 
 .h1 span {
@@ -18,7 +23,7 @@
 }
 
 .container1 {
-    width: 400px;
+    width: 100%;
     padding: 30px;
     margin: 20px;
 }
@@ -197,7 +202,7 @@
 
 
 .con {
-    width: 500px;
+    width: 600px;
 }
 
 .radial-bars {

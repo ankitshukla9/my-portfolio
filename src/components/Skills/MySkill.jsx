@@ -22,7 +22,7 @@ function Skill() {
         <>
             <h1 className='h1'>My <span>Skills</span></h1>
             <section className='section'>
-                <div className="container1" id="Skill">
+                <div className="container1 con" id="Skill">
                     <h1 className="heading1">Technical Skills</h1>
 
                     <div className="technical-bars">
