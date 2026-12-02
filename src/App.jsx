@@ -1,10 +1,10 @@
 import Header from "./components/Header/Header";
 import Home from "./components/Home/Home";
 import About from "./components/About/About";
-import Service from "./components/Service/Service";
+import Service from "./components/service/Service";
+import Contact from "./components/contact/Contact";
 import Skills from "./components/Skills/MySkill";
 import Project from "./components/Project/Project";
-import Contact from "./components/Contact/Contact";
 
 function App() {
   return (
