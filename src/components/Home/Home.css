@@ -299,3 +299,17 @@
          height: 180px;
      }
  }
+
+ .home-content p {
+     display: block !important;
+     position: relative !important;
+     margin-bottom: 30px !important;
+ }
+
+ .home-sci {
+     display: flex !important;
+     position: relative !important;
+     clear: both;
+     margin-top: 30px !important;
+     z-index: 10;
+ }
